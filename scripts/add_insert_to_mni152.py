@@ -1,4 +1,4 @@
-"""Embed a heterogeneity insert inside the REAL MNI152
+"""Passo 1 (Strada A): embed a heterogeneity insert inside the REAL MNI152
 anatomy, not a bare water box.
 
 Takes the MNI152 tissue-label .mha + material_map.csv, relabels a small box of
@@ -8,15 +8,15 @@ unchanged -- only voxel labels change -- so the existing run_mni152 scoring
 macro (mesh 65x77x63) and run.config apply verbatim; only material_map + .mha
 paths differ.
 
-This places a heterogeneity inside real anatomy, with the surrounding
-scatter and heterogeneity, instead of in a bare water box.
-
-
-
+This is "the real Track B step": the Stage-2 sweep already quantified the air-
+cavity (-10% at 6 MV) and calcification effects in a controlled water box; doing
+it inside real anatomy produces the closure figure (dose perturbation in a real
+brain, with surrounding scatter/heterogeneity) via
+scripts/compare_insert_perturbation.py.
 
 Materials (CSV density is authoritative -- MaterialMap passes it as an override):
   air cavity     -> G4_AIR 0.001205 g/cm3
-  calcification  -> G4_BONE_CORTICAL_ICRP 1.850 g/cm3
+  calcification  -> G4_BONE_CORTICAL_ICRP 1.850 g/cm3  (same proxy as Stage-2)
 
 Usage:
   python scripts/add_insert_to_mni152.py --preset air   --out-dir data/derived/mni152_insert_air
@@ -38,12 +38,12 @@ from g4brainatlasdose.contracts import load_material_map_csv  # noqa: E402
 
 PRESETS = {
     "air":  dict(material="G4_AIR", density=0.001205,
-                 desc="Air cavity insert"),
+                 desc="Air cavity insert (Track B geometric heterogeneity)"),
     "calc": dict(material="G4_BONE_CORTICAL_ICRP", density=1.850,
-                 desc="Calcification insert; ICRU-44 cortical bone proxy"),
+                 desc="Calcification insert; ICRU-44 cortical bone proxy (Stage-2)"),
     "hap":  dict(material="HYDROXYAPATITE", density=2.2,
                  desc="Calcification insert; hydroxyapatite Ca10(PO4)6(OH)2, "
-                      "rho=2.2 g/cm3"),
+                      "rho=2.2 g/cm3 (mid of the kV density bracket 1.5-3.16)"),
 }
 PARENCHYMA_DEFAULT = (2, 3)  # GM, WM
 

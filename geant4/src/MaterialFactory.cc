@@ -49,11 +49,11 @@ G4Material* buildBrainTissue(const G4String& id) {
 }
 
 // Hydroxyapatite Ca10(PO4)6(OH)2 -- the realistic mineral of dystrophic/
-// physiological brain calcification (an alternative to the G4_BONE_CORTICAL_ICRP
-// proxy). Mass fractions from the stoichiometric
+// physiological brain calcification, replacing the G4_BONE_CORTICAL_ICRP proxy
+// used in the Stage-2/Fase-2 kV sweep. Mass fractions from the stoichiometric
 // molar mass 1004.61 g/mol (Ca 39.894, P 18.499, O 41.406, H 0.201 %; sum 100).
-// Default density 3.16 g/cm3 = crystalline HAp (upper bound); lower densities
-// are set via the density override in Get().
+// Default density 3.16 g/cm3 = crystalline HAp (upper bound); the kV sweep
+// brackets softer calcification via the density override in Get().
 G4Material* buildHydroxyapatite() {
   static const Tissue hap = {3.16, {{"Ca", 39.894}, {"P", 18.499},
                                     {"O", 41.406}, {"H", 0.201}}};

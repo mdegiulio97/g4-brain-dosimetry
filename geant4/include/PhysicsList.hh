@@ -3,8 +3,8 @@
 //
 // Default G4EmStandardPhysics_option4 ("EMZ"), the IAEA G4-Med reference for
 // medical photons (docs/PHYSICS_LIST_AND_CONVERGENCE.md). Livermore/Penelope
-// are selectable for kV studies where atomic shells matter.
-// No hadronic physics: pure photon/electron/positron transport.
+// are selectable for any future kV study where atomic shells matter (Track B,
+// option B). No hadronic physics: pure photon/electron/positron transport.
 #ifndef G4BAD_PHYSICSLIST_HH
 #define G4BAD_PHYSICSLIST_HH
 

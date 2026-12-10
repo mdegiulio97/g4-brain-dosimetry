@@ -1,0 +1,9 @@
+row_type,label,30keV,60keV,100keV,150keV,2MeV,6MeV
+dose_ratio_vs_water,water,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000
+dose_ratio_vs_water,soft_tissue_icru44,0.9878,1.0053,1.0039,1.0018,0.9992,0.9978
+dose_ratio_vs_water,bone_cortical_icru44,5.0861,3.1310,1.5566,1.0970,0.9423,0.9634
+dose_ratio_vs_water,air_dry,0.9640,0.9533,0.9132,0.9030,0.9269,0.9273
+dose_ratio_vs_water,iron,12.5690,8.9969,3.3397,1.5268,0.9478,1.0427
+iron_loaded_tissue,normal_0.05mg_g,1.0006,1.0004,1.0001,1.0000,1.0000,1.0000
+iron_loaded_tissue,pathological_0.5mg_g,1.0058,1.0040,1.0012,1.0003,1.0000,1.0000
+iron_loaded_tissue,aggressive_1mg_g,1.0116,1.0080,1.0023,1.0005,0.9999,1.0000

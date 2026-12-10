@@ -1,0 +1,9 @@
+# kV baseline: real MNI152 anatomy, NO insert, Livermore (kV-accurate) physics.
+# Matched no-insert baseline for the hydroxyapatite kV embedding (Leg C of the
+# kV-hardening iteration). Run with run_mni152.generated.mac at a kV energy, e.g.
+#   G4BAD_ENERGY="0.100 MeV" G4BAD_NPRIM=2000000 G4BAD_OUT=reports/mni152_kv_hap/dose_baseline.txt
+geometry = voxel_phantom
+tissue_labels_mha = data/derived/mni152/tissue_labels.mha
+material_map_csv = data/derived/mni152/material_map.csv
+em_physics = livermore
+production_cut_mm = 0.1

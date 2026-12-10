@@ -16,7 +16,7 @@ public:
   G4VPhysicalVolume* Construct() override;
 
 private:
-  // Water box (+ optional insert): the benchmark geometry.
+  // Water box (+ optional insert): the Stage-1 sensitivity geometry.
   void BuildWaterPhantom(G4LogicalVolume* worldLV) const;
   // Voxelised phantom from tissue_labels.mha + material_map.csv (Stage C2).
   void BuildVoxelPhantom(G4LogicalVolume* worldLV, const LabelVolume& vol) const;

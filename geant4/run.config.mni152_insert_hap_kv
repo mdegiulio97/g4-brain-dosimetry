@@ -1,0 +1,9 @@
+# kV embedding: real MNI152 anatomy with a HYDROXYAPATITE calcification insert
+# (label 4, rho=2.2 g/cm3), Livermore (kV-accurate) physics. Companion to
+# run.config.mni152_kv (matched no-insert baseline). Leg C of the kV-hardening
+# iteration -- the anatomical closure of the positive kV calcification result.
+geometry = voxel_phantom
+tissue_labels_mha = data/derived/mni152_insert_hap/tissue_labels.mha
+material_map_csv = data/derived/mni152_insert_hap/material_map.csv
+em_physics = livermore
+production_cut_mm = 0.1

@@ -1,0 +1,10 @@
+energy,insert_material,mc_dose_ratio_vs_water,stage0_analytic
+0.060MeV,calcification_bone_cortical,3.129,3.131
+0.100MeV,calcification_bone_cortical,2.249,1.557
+6MeV,calcification_bone_cortical,0.957,0.963
+0.060MeV,iron_loaded_1mg_g,1.033,1.008
+0.100MeV,iron_loaded_1mg_g,1.016,1.002
+6MeV,iron_loaded_1mg_g,1.001,1.000
+0.060MeV,air_cavity,0.929,0.953
+0.100MeV,air_cavity,0.750,0.913
+6MeV,air_cavity,0.899,0.927
