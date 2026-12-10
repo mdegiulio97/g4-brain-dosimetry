@@ -5,8 +5,8 @@
 # water_with_insert, chosen in run.config). Set before launching:
 #   G4BAD_ENERGY  e.g. "6 MeV"   (number AND unit)
 #   G4BAD_NPRIM   e.g. "2000000"
-#   G4BAD_OUT     e.g. "reports/run/dose_6MeV_insert.txt"
-# (the calling script sets these and creates the output directory.)
+#   G4BAD_OUT     e.g. "reports/scoping_mc/dose_6MeV_insert.txt"
+# (scripts/run_mc_sensitivity.py sets these and creates the output directory.)
 
 /control/getEnv G4BAD_ENERGY
 /control/getEnv G4BAD_NPRIM

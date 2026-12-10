@@ -11,7 +11,9 @@ The repository contains a small Geant4 application (C++) and a Python layer arou
 - **Sources**: monoenergetic beams, a cited 6 MV spectrum, a parallel or divergent (SSD point source) field, and a 120 kVp spectrum generated with SpekPy.
 - **Analytics** (`python/g4brainatlasdose/`): dose-map I/O, Monte Carlo statistical uncertainty per voxel and per region, regional dose aggregation on the Harvard-Oxford atlas, QC reports and run manifests with reproducibility metadata.
 
-Extracted from a private research repository; results under preparation are not included.
+## kV calcification note
+
+`kv_calcification_note/` holds the code, per-batch results and figures of the technical note *Mislabelled brain calcifications in low-energy intraoperative radiotherapy: a Monte Carlo estimate of the dose error behind the calcification*: an intracranial 50 kV point source in a PMMA applicator, a hydroxyapatite calcification labelled as tissue or iron-laden tissue, and the resulting dose error inside and behind it. See `kv_calcification_note/README.md`.
 
 ## Validation: 6 MV water depth dose
 
@@ -31,7 +33,8 @@ scripts/         phantom building, spectra, benchmark analysis, regional report,
 configs/         example atlas-label and material-map files
 data/reference/  6 MV and 120 kVp spectra, BJR-25 reference landmarks (with provenance)
 docs/            interface contract, material assignment, physics list, atlas setup, voxel phantom
-reports/benchmark_mc/  water depth-dose benchmark
+reports/         water depth-dose benchmark, kV material sweeps, MNI152 runs with a heterogeneity insert
+kv_calcification_note/  code and data of the kV calcification technical note
 tests/           unit tests for the Python layer (no Geant4 needed)
 ```
 
@@ -65,6 +68,7 @@ g4brainatlasdose-mvp --help                        # regional-dose CLI
 - MNI152 ICBM 2009c tissue priors and the Harvard-Oxford atlas are downloaded at run time (via nilearn) and are subject to their own licences; they are not redistributed here.
 - Spectra and reference landmarks in `data/reference/` carry their provenance and citations in the accompanying files.
 
-## License
+## License and citation
 
-Code: MIT (see `LICENSE`).
+Code: MIT (see `LICENSE`). Data, tables and figures in `kv_calcification_note/`: CC BY 4.0.
+To cite the software, see `CITATION.cff`.

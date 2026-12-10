@@ -1,0 +1,10 @@
+# MNI152 anatomy + AIR-CAVITY heterogeneity insert (Passo 1, Strada A).
+# Same grid as run.config.mni152 (only labels differ), so the run_mni152 scoring
+# macro (mesh 65x77x63) applies verbatim. Build the inputs with:
+#   python scripts/add_insert_to_mni152.py --preset air \
+#       --out-dir data/derived/mni152_insert_air
+geometry = voxel_phantom
+tissue_labels_mha = data/derived/mni152_insert_air/tissue_labels.mha
+material_map_csv = data/derived/mni152_insert_air/material_map.csv
+em_physics = option4
+production_cut_mm = 0.1

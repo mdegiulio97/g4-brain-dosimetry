@@ -1,9 +1,9 @@
-"""Generate a CITED kVp bremsstrahlung spectrum with
+"""Fase kV-hardening (Leg B): generate a CITED kVp bremsstrahlung spectrum with
 SpekPy and write it in the EGSnrc .spectrum format already parsed by
 scripts/egsnrc_spectrum_to_macro.py (parse_egsnrc_spectrum).
 
-The result is a reproducible, citable, polyenergetic kV source:
-
+This closes the "monoenergetic probes, no absolute kVp number" caveat of
+reports/kv_mc/REPORT.md with a reproducible, citable, polyenergetic source:
 
   SpekPy v2.0 -- Poludniowski, Omar, Bujila, Andreo, "Technical Note: SpekPy
   v2.0 -- a software toolkit for modeling x-ray tube spectra", Medical Physics

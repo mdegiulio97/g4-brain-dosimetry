@@ -1,0 +1,341 @@
+# Validazione NIST, fascio monoenergetico (energia da G4BAD_ENERGY).
+/control/getEnv G4BAD_ENERGY
+/control/getEnv G4BAD_NPRIM
+/control/getEnv G4BAD_OUT
+/control/getEnv G4BAD_OUT_INS
+
+/run/initialize
+
+# Voxel centrale (equilibrio): dose + spettro di fluenza dei fotoni.
+/score/create/boxMesh v
+/score/mesh/boxSize 1. 1. 0.5 cm
+/score/mesh/nBin 1 1 1
+/score/mesh/translate/xyz 0 0 -5 cm
+/score/quantity/doseDeposit dose Gy
+/score/quantity/cellFlux phi001 percm2
+/score/filter/particleWithKineticEnergy f001 0.5 1.5 keV gamma
+/score/quantity/cellFlux phi002 percm2
+/score/filter/particleWithKineticEnergy f002 1.5 2.5 keV gamma
+/score/quantity/cellFlux phi003 percm2
+/score/filter/particleWithKineticEnergy f003 2.5 3.5 keV gamma
+/score/quantity/cellFlux phi004 percm2
+/score/filter/particleWithKineticEnergy f004 3.5 4.5 keV gamma
+/score/quantity/cellFlux phi005 percm2
+/score/filter/particleWithKineticEnergy f005 4.5 5.5 keV gamma
+/score/quantity/cellFlux phi006 percm2
+/score/filter/particleWithKineticEnergy f006 5.5 6.5 keV gamma
+/score/quantity/cellFlux phi007 percm2
+/score/filter/particleWithKineticEnergy f007 6.5 7.5 keV gamma
+/score/quantity/cellFlux phi008 percm2
+/score/filter/particleWithKineticEnergy f008 7.5 8.5 keV gamma
+/score/quantity/cellFlux phi009 percm2
+/score/filter/particleWithKineticEnergy f009 8.5 9.5 keV gamma
+/score/quantity/cellFlux phi010 percm2
+/score/filter/particleWithKineticEnergy f010 9.5 10.5 keV gamma
+/score/quantity/cellFlux phi011 percm2
+/score/filter/particleWithKineticEnergy f011 10.5 11.5 keV gamma
+/score/quantity/cellFlux phi012 percm2
+/score/filter/particleWithKineticEnergy f012 11.5 12.5 keV gamma
+/score/quantity/cellFlux phi013 percm2
+/score/filter/particleWithKineticEnergy f013 12.5 13.5 keV gamma
+/score/quantity/cellFlux phi014 percm2
+/score/filter/particleWithKineticEnergy f014 13.5 14.5 keV gamma
+/score/quantity/cellFlux phi015 percm2
+/score/filter/particleWithKineticEnergy f015 14.5 15.5 keV gamma
+/score/quantity/cellFlux phi016 percm2
+/score/filter/particleWithKineticEnergy f016 15.5 16.5 keV gamma
+/score/quantity/cellFlux phi017 percm2
+/score/filter/particleWithKineticEnergy f017 16.5 17.5 keV gamma
+/score/quantity/cellFlux phi018 percm2
+/score/filter/particleWithKineticEnergy f018 17.5 18.5 keV gamma
+/score/quantity/cellFlux phi019 percm2
+/score/filter/particleWithKineticEnergy f019 18.5 19.5 keV gamma
+/score/quantity/cellFlux phi020 percm2
+/score/filter/particleWithKineticEnergy f020 19.5 20.5 keV gamma
+/score/quantity/cellFlux phi021 percm2
+/score/filter/particleWithKineticEnergy f021 20.5 21.5 keV gamma
+/score/quantity/cellFlux phi022 percm2
+/score/filter/particleWithKineticEnergy f022 21.5 22.5 keV gamma
+/score/quantity/cellFlux phi023 percm2
+/score/filter/particleWithKineticEnergy f023 22.5 23.5 keV gamma
+/score/quantity/cellFlux phi024 percm2
+/score/filter/particleWithKineticEnergy f024 23.5 24.5 keV gamma
+/score/quantity/cellFlux phi025 percm2
+/score/filter/particleWithKineticEnergy f025 24.5 25.5 keV gamma
+/score/quantity/cellFlux phi026 percm2
+/score/filter/particleWithKineticEnergy f026 25.5 26.5 keV gamma
+/score/quantity/cellFlux phi027 percm2
+/score/filter/particleWithKineticEnergy f027 26.5 27.5 keV gamma
+/score/quantity/cellFlux phi028 percm2
+/score/filter/particleWithKineticEnergy f028 27.5 28.5 keV gamma
+/score/quantity/cellFlux phi029 percm2
+/score/filter/particleWithKineticEnergy f029 28.5 29.5 keV gamma
+/score/quantity/cellFlux phi030 percm2
+/score/filter/particleWithKineticEnergy f030 29.5 30.5 keV gamma
+/score/quantity/cellFlux phi031 percm2
+/score/filter/particleWithKineticEnergy f031 30.5 31.5 keV gamma
+/score/quantity/cellFlux phi032 percm2
+/score/filter/particleWithKineticEnergy f032 31.5 32.5 keV gamma
+/score/quantity/cellFlux phi033 percm2
+/score/filter/particleWithKineticEnergy f033 32.5 33.5 keV gamma
+/score/quantity/cellFlux phi034 percm2
+/score/filter/particleWithKineticEnergy f034 33.5 34.5 keV gamma
+/score/quantity/cellFlux phi035 percm2
+/score/filter/particleWithKineticEnergy f035 34.5 35.5 keV gamma
+/score/quantity/cellFlux phi036 percm2
+/score/filter/particleWithKineticEnergy f036 35.5 36.5 keV gamma
+/score/quantity/cellFlux phi037 percm2
+/score/filter/particleWithKineticEnergy f037 36.5 37.5 keV gamma
+/score/quantity/cellFlux phi038 percm2
+/score/filter/particleWithKineticEnergy f038 37.5 38.5 keV gamma
+/score/quantity/cellFlux phi039 percm2
+/score/filter/particleWithKineticEnergy f039 38.5 39.5 keV gamma
+/score/quantity/cellFlux phi040 percm2
+/score/filter/particleWithKineticEnergy f040 39.5 40.5 keV gamma
+/score/quantity/cellFlux phi041 percm2
+/score/filter/particleWithKineticEnergy f041 40.5 41.5 keV gamma
+/score/quantity/cellFlux phi042 percm2
+/score/filter/particleWithKineticEnergy f042 41.5 42.5 keV gamma
+/score/quantity/cellFlux phi043 percm2
+/score/filter/particleWithKineticEnergy f043 42.5 43.5 keV gamma
+/score/quantity/cellFlux phi044 percm2
+/score/filter/particleWithKineticEnergy f044 43.5 44.5 keV gamma
+/score/quantity/cellFlux phi045 percm2
+/score/filter/particleWithKineticEnergy f045 44.5 45.5 keV gamma
+/score/quantity/cellFlux phi046 percm2
+/score/filter/particleWithKineticEnergy f046 45.5 46.5 keV gamma
+/score/quantity/cellFlux phi047 percm2
+/score/filter/particleWithKineticEnergy f047 46.5 47.5 keV gamma
+/score/quantity/cellFlux phi048 percm2
+/score/filter/particleWithKineticEnergy f048 47.5 48.5 keV gamma
+/score/quantity/cellFlux phi049 percm2
+/score/filter/particleWithKineticEnergy f049 48.5 49.5 keV gamma
+/score/quantity/cellFlux phi050 percm2
+/score/filter/particleWithKineticEnergy f050 49.5 50.5 keV gamma
+/score/quantity/cellFlux phi051 percm2
+/score/filter/particleWithKineticEnergy f051 50.5 51.5 keV gamma
+/score/quantity/cellFlux phi052 percm2
+/score/filter/particleWithKineticEnergy f052 51.5 52.5 keV gamma
+/score/quantity/cellFlux phi053 percm2
+/score/filter/particleWithKineticEnergy f053 52.5 53.5 keV gamma
+/score/quantity/cellFlux phi054 percm2
+/score/filter/particleWithKineticEnergy f054 53.5 54.5 keV gamma
+/score/quantity/cellFlux phi055 percm2
+/score/filter/particleWithKineticEnergy f055 54.5 55.5 keV gamma
+/score/quantity/cellFlux phi056 percm2
+/score/filter/particleWithKineticEnergy f056 55.5 56.5 keV gamma
+/score/quantity/cellFlux phi057 percm2
+/score/filter/particleWithKineticEnergy f057 56.5 57.5 keV gamma
+/score/quantity/cellFlux phi058 percm2
+/score/filter/particleWithKineticEnergy f058 57.5 58.5 keV gamma
+/score/quantity/cellFlux phi059 percm2
+/score/filter/particleWithKineticEnergy f059 58.5 59.5 keV gamma
+/score/quantity/cellFlux phi060 percm2
+/score/filter/particleWithKineticEnergy f060 59.5 60.5 keV gamma
+/score/quantity/cellFlux phi061 percm2
+/score/filter/particleWithKineticEnergy f061 60.5 61.5 keV gamma
+/score/quantity/cellFlux phi062 percm2
+/score/filter/particleWithKineticEnergy f062 61.5 62.5 keV gamma
+/score/quantity/cellFlux phi063 percm2
+/score/filter/particleWithKineticEnergy f063 62.5 63.5 keV gamma
+/score/quantity/cellFlux phi064 percm2
+/score/filter/particleWithKineticEnergy f064 63.5 64.5 keV gamma
+/score/quantity/cellFlux phi065 percm2
+/score/filter/particleWithKineticEnergy f065 64.5 65.5 keV gamma
+/score/quantity/cellFlux phi066 percm2
+/score/filter/particleWithKineticEnergy f066 65.5 66.5 keV gamma
+/score/quantity/cellFlux phi067 percm2
+/score/filter/particleWithKineticEnergy f067 66.5 67.5 keV gamma
+/score/quantity/cellFlux phi068 percm2
+/score/filter/particleWithKineticEnergy f068 67.5 68.5 keV gamma
+/score/quantity/cellFlux phi069 percm2
+/score/filter/particleWithKineticEnergy f069 68.5 69.5 keV gamma
+/score/quantity/cellFlux phi070 percm2
+/score/filter/particleWithKineticEnergy f070 69.5 70.5 keV gamma
+/score/quantity/cellFlux phi071 percm2
+/score/filter/particleWithKineticEnergy f071 70.5 71.5 keV gamma
+/score/quantity/cellFlux phi072 percm2
+/score/filter/particleWithKineticEnergy f072 71.5 72.5 keV gamma
+/score/quantity/cellFlux phi073 percm2
+/score/filter/particleWithKineticEnergy f073 72.5 73.5 keV gamma
+/score/quantity/cellFlux phi074 percm2
+/score/filter/particleWithKineticEnergy f074 73.5 74.5 keV gamma
+/score/quantity/cellFlux phi075 percm2
+/score/filter/particleWithKineticEnergy f075 74.5 75.5 keV gamma
+/score/quantity/cellFlux phi076 percm2
+/score/filter/particleWithKineticEnergy f076 75.5 76.5 keV gamma
+/score/quantity/cellFlux phi077 percm2
+/score/filter/particleWithKineticEnergy f077 76.5 77.5 keV gamma
+/score/quantity/cellFlux phi078 percm2
+/score/filter/particleWithKineticEnergy f078 77.5 78.5 keV gamma
+/score/quantity/cellFlux phi079 percm2
+/score/filter/particleWithKineticEnergy f079 78.5 79.5 keV gamma
+/score/quantity/cellFlux phi080 percm2
+/score/filter/particleWithKineticEnergy f080 79.5 80.5 keV gamma
+/score/quantity/cellFlux phi081 percm2
+/score/filter/particleWithKineticEnergy f081 80.5 81.5 keV gamma
+/score/quantity/cellFlux phi082 percm2
+/score/filter/particleWithKineticEnergy f082 81.5 82.5 keV gamma
+/score/quantity/cellFlux phi083 percm2
+/score/filter/particleWithKineticEnergy f083 82.5 83.5 keV gamma
+/score/quantity/cellFlux phi084 percm2
+/score/filter/particleWithKineticEnergy f084 83.5 84.5 keV gamma
+/score/quantity/cellFlux phi085 percm2
+/score/filter/particleWithKineticEnergy f085 84.5 85.5 keV gamma
+/score/quantity/cellFlux phi086 percm2
+/score/filter/particleWithKineticEnergy f086 85.5 86.5 keV gamma
+/score/quantity/cellFlux phi087 percm2
+/score/filter/particleWithKineticEnergy f087 86.5 87.5 keV gamma
+/score/quantity/cellFlux phi088 percm2
+/score/filter/particleWithKineticEnergy f088 87.5 88.5 keV gamma
+/score/quantity/cellFlux phi089 percm2
+/score/filter/particleWithKineticEnergy f089 88.5 89.5 keV gamma
+/score/quantity/cellFlux phi090 percm2
+/score/filter/particleWithKineticEnergy f090 89.5 90.5 keV gamma
+/score/quantity/cellFlux phi091 percm2
+/score/filter/particleWithKineticEnergy f091 90.5 91.5 keV gamma
+/score/quantity/cellFlux phi092 percm2
+/score/filter/particleWithKineticEnergy f092 91.5 92.5 keV gamma
+/score/quantity/cellFlux phi093 percm2
+/score/filter/particleWithKineticEnergy f093 92.5 93.5 keV gamma
+/score/quantity/cellFlux phi094 percm2
+/score/filter/particleWithKineticEnergy f094 93.5 94.5 keV gamma
+/score/quantity/cellFlux phi095 percm2
+/score/filter/particleWithKineticEnergy f095 94.5 95.5 keV gamma
+/score/quantity/cellFlux phi096 percm2
+/score/filter/particleWithKineticEnergy f096 95.5 96.5 keV gamma
+/score/quantity/cellFlux phi097 percm2
+/score/filter/particleWithKineticEnergy f097 96.5 97.5 keV gamma
+/score/quantity/cellFlux phi098 percm2
+/score/filter/particleWithKineticEnergy f098 97.5 98.5 keV gamma
+/score/quantity/cellFlux phi099 percm2
+/score/filter/particleWithKineticEnergy f099 98.5 99.5 keV gamma
+/score/quantity/cellFlux phi100 percm2
+/score/filter/particleWithKineticEnergy f100 99.5 100.5 keV gamma
+/score/quantity/cellFlux phi101 percm2
+/score/filter/particleWithKineticEnergy f101 100.5 101.5 keV gamma
+/score/quantity/cellFlux phi102 percm2
+/score/filter/particleWithKineticEnergy f102 101.5 102.5 keV gamma
+/score/quantity/cellFlux phi103 percm2
+/score/filter/particleWithKineticEnergy f103 102.5 103.5 keV gamma
+/score/quantity/cellFlux phi104 percm2
+/score/filter/particleWithKineticEnergy f104 103.5 104.5 keV gamma
+/score/quantity/cellFlux phi105 percm2
+/score/filter/particleWithKineticEnergy f105 104.5 105.5 keV gamma
+/score/quantity/cellFlux phi106 percm2
+/score/filter/particleWithKineticEnergy f106 105.5 106.5 keV gamma
+/score/quantity/cellFlux phi107 percm2
+/score/filter/particleWithKineticEnergy f107 106.5 107.5 keV gamma
+/score/quantity/cellFlux phi108 percm2
+/score/filter/particleWithKineticEnergy f108 107.5 108.5 keV gamma
+/score/quantity/cellFlux phi109 percm2
+/score/filter/particleWithKineticEnergy f109 108.5 109.5 keV gamma
+/score/quantity/cellFlux phi110 percm2
+/score/filter/particleWithKineticEnergy f110 109.5 110.5 keV gamma
+/score/quantity/cellFlux phi111 percm2
+/score/filter/particleWithKineticEnergy f111 110.5 111.5 keV gamma
+/score/quantity/cellFlux phi112 percm2
+/score/filter/particleWithKineticEnergy f112 111.5 112.5 keV gamma
+/score/quantity/cellFlux phi113 percm2
+/score/filter/particleWithKineticEnergy f113 112.5 113.5 keV gamma
+/score/quantity/cellFlux phi114 percm2
+/score/filter/particleWithKineticEnergy f114 113.5 114.5 keV gamma
+/score/quantity/cellFlux phi115 percm2
+/score/filter/particleWithKineticEnergy f115 114.5 115.5 keV gamma
+/score/quantity/cellFlux phi116 percm2
+/score/filter/particleWithKineticEnergy f116 115.5 116.5 keV gamma
+/score/quantity/cellFlux phi117 percm2
+/score/filter/particleWithKineticEnergy f117 116.5 117.5 keV gamma
+/score/quantity/cellFlux phi118 percm2
+/score/filter/particleWithKineticEnergy f118 117.5 118.5 keV gamma
+/score/quantity/cellFlux phi119 percm2
+/score/filter/particleWithKineticEnergy f119 118.5 119.5 keV gamma
+/score/quantity/cellFlux phi120 percm2
+/score/filter/particleWithKineticEnergy f120 119.5 120.5 keV gamma
+/score/quantity/cellFlux phi121 percm2
+/score/filter/particleWithKineticEnergy f121 120.5 121.5 keV gamma
+/score/quantity/cellFlux phi122 percm2
+/score/filter/particleWithKineticEnergy f122 121.5 122.5 keV gamma
+/score/quantity/cellFlux phi123 percm2
+/score/filter/particleWithKineticEnergy f123 122.5 123.5 keV gamma
+/score/quantity/cellFlux phi124 percm2
+/score/filter/particleWithKineticEnergy f124 123.5 124.5 keV gamma
+/score/quantity/cellFlux phi125 percm2
+/score/filter/particleWithKineticEnergy f125 124.5 125.5 keV gamma
+/score/quantity/cellFlux phi126 percm2
+/score/filter/particleWithKineticEnergy f126 125.5 126.5 keV gamma
+/score/quantity/cellFlux phi127 percm2
+/score/filter/particleWithKineticEnergy f127 126.5 127.5 keV gamma
+/score/quantity/cellFlux phi128 percm2
+/score/filter/particleWithKineticEnergy f128 127.5 128.5 keV gamma
+/score/quantity/cellFlux phi129 percm2
+/score/filter/particleWithKineticEnergy f129 128.5 129.5 keV gamma
+/score/quantity/cellFlux phi130 percm2
+/score/filter/particleWithKineticEnergy f130 129.5 130.5 keV gamma
+/score/quantity/cellFlux phi131 percm2
+/score/filter/particleWithKineticEnergy f131 130.5 131.5 keV gamma
+/score/quantity/cellFlux phi132 percm2
+/score/filter/particleWithKineticEnergy f132 131.5 132.5 keV gamma
+/score/quantity/cellFlux phi133 percm2
+/score/filter/particleWithKineticEnergy f133 132.5 133.5 keV gamma
+/score/quantity/cellFlux phi134 percm2
+/score/filter/particleWithKineticEnergy f134 133.5 134.5 keV gamma
+/score/quantity/cellFlux phi135 percm2
+/score/filter/particleWithKineticEnergy f135 134.5 135.5 keV gamma
+/score/quantity/cellFlux phi136 percm2
+/score/filter/particleWithKineticEnergy f136 135.5 136.5 keV gamma
+/score/quantity/cellFlux phi137 percm2
+/score/filter/particleWithKineticEnergy f137 136.5 137.5 keV gamma
+/score/quantity/cellFlux phi138 percm2
+/score/filter/particleWithKineticEnergy f138 137.5 138.5 keV gamma
+/score/quantity/cellFlux phi139 percm2
+/score/filter/particleWithKineticEnergy f139 138.5 139.5 keV gamma
+/score/quantity/cellFlux phi140 percm2
+/score/filter/particleWithKineticEnergy f140 139.5 140.5 keV gamma
+/score/quantity/cellFlux phi141 percm2
+/score/filter/particleWithKineticEnergy f141 140.5 141.5 keV gamma
+/score/quantity/cellFlux phi142 percm2
+/score/filter/particleWithKineticEnergy f142 141.5 142.5 keV gamma
+/score/quantity/cellFlux phi143 percm2
+/score/filter/particleWithKineticEnergy f143 142.5 143.5 keV gamma
+/score/quantity/cellFlux phi144 percm2
+/score/filter/particleWithKineticEnergy f144 143.5 144.5 keV gamma
+/score/quantity/cellFlux phi145 percm2
+/score/filter/particleWithKineticEnergy f145 144.5 145.5 keV gamma
+/score/quantity/cellFlux phi146 percm2
+/score/filter/particleWithKineticEnergy f146 145.5 146.5 keV gamma
+/score/quantity/cellFlux phi147 percm2
+/score/filter/particleWithKineticEnergy f147 146.5 147.5 keV gamma
+/score/quantity/cellFlux phi148 percm2
+/score/filter/particleWithKineticEnergy f148 147.5 148.5 keV gamma
+/score/quantity/cellFlux phi149 percm2
+/score/filter/particleWithKineticEnergy f149 148.5 149.5 keV gamma
+/score/quantity/cellFlux phi150 percm2
+/score/filter/particleWithKineticEnergy f150 149.5 150.5 keV gamma
+/score/quantity/cellFlux phiover percm2
+/score/filter/particleWithKineticEnergy fover 150.5 7000 keV gamma
+/score/close
+
+# Inserto intero: solo dose.
+/score/create/boxMesh ins
+/score/mesh/boxSize 2. 2. 1. cm
+/score/mesh/nBin 1 1 1
+/score/mesh/translate/xyz 0 0 -5 cm
+/score/quantity/doseDeposit dose Gy
+/score/close
+
+/gps/particle gamma
+/gps/ene/type Mono
+/gps/ene/mono {G4BAD_ENERGY}
+/gps/pos/type Plane
+/gps/pos/shape Square
+/gps/pos/halfx 5 cm
+/gps/pos/halfy 5 cm
+/gps/pos/centre 0 0 -15.5 cm
+/gps/direction 0 0 1
+
+/run/printProgress 1000000
+/run/beamOn {G4BAD_NPRIM}
+
+/score/dumpAllQuantitiesToFile v {G4BAD_OUT}
+/score/dumpAllQuantitiesToFile ins {G4BAD_OUT_INS}

@@ -4,8 +4,8 @@
 // compiled on the authoring machine (no Geant4/compiler present). Build inside
 // the provided Docker image before trusting it.
 //
-// The geometry is intentionally minimal:
-// a water box with one optional rectangular insert whose
+// The geometry is intentionally minimal for Stage-1 confirmation of the Stage-0
+// analytic scoping: a water box with one optional rectangular insert whose
 // material/size/depth are set here. Beam and scoring mesh live in the macros
 // (GPS + command-based scoring), so the C++ surface stays small and leans on
 // Geant4's already-tested machinery.
@@ -36,7 +36,7 @@ public:
   G4double worldHalfZcm = -1.;
 
   // EM physics: "option4" (default), "option3", "livermore", "penelope".
-  // Livermore/Penelope are recommended at kV energies.
+  // Livermore/Penelope matter only if the study moves to kV (Track B option B).
   G4String emPhysics = "option4";
 
   // Range production cut (mm). 0.1 mm ~ half of a 1 mm voxel (AAPM TG-105).

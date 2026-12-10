@@ -25,10 +25,10 @@ production_cut_mm = 0.1
 # --- insert (used only when geometry = water_with_insert) ---
 # Material id (MaterialFactory): NIST id, brain tissue (CSF|GRAY_MATTER|
 # WHITE_MATTER), or FE_LOADED:<mg_per_g>.
-# Examples:
+# Examples to confirm Stage-0:
 #   G4_BONE_CORTICAL_ICRP  -> calcification proxy
 #   G4_AIR                 -> resection cavity (geometric effect)
-#   FE_LOADED:1.0          -> iron-loaded tissue
+#   FE_LOADED:1.0          -> aggressive iron overload (expect ~no MV effect)
 insert_material = G4_BONE_CORTICAL_ICRP
 
 insert_size_cm = 4 4 2

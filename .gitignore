@@ -21,11 +21,17 @@ reports/**/*_smoke.txt
 # large phantom dose dumps (regenerable from the committed macro + phantom generator)
 reports/phantom_mc/*.txt
 
+# Stage-2 sensitivity sweep dumps/logs (regenerable via run_scoping_wsl.sh; keep
+# the small derived mc_sensitivity.csv + report)
+reports/scoping_mc/*.txt
+reports/scoping_mc/*.log
 
 # MNI152 anatomy dose dumps/logs (regenerable; keep the report)
 reports/mni152_mc/*.txt
 reports/mni152_mc/*.log
 
+# MNI152 insert dose dumps/logs (regenerable; keep REPORT.md + axial_profile CSVs)
+reports/mni152_insert_*/dose.txt
 
 # binary / Monte Carlo outputs
 *.root
@@ -59,4 +65,11 @@ Thumbs.db
 python/*.egg-info/
 
 
+# kV sweep dose dumps/log (regenerable; keep REPORT.md + mc_sensitivity.csv)
+reports/kv_mc/*.txt
+reports/kv_mc/*.log
+reports/kv_mc_run.log
 
+# kV anatomy embedding dumps/logs (regenerable; keep REPORT.md/REGION.md/*.csv)
+reports/mni152_kv_hap/*.txt
+reports/mni152_kv_hap/*.log

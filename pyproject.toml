@@ -41,6 +41,10 @@ line-length = 100
 [tool.ruff.lint]
 select = ["E4", "E7", "E9", "F"]
 
+[tool.ruff.lint.per-file-ignores]
+# code of the kV note, kept as it was run (l = batch index, compact one-liners)
+"kv_calcification_note/**" = ["E702", "E741"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["python"]

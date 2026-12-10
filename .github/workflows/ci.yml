@@ -24,3 +24,7 @@ jobs:
 
       - name: Run tests
         run: pytest -q
+
+      - name: Run tests of the kV calcification note
+        working-directory: kv_calcification_note
+        run: pytest -q sorgente_interna/tests
