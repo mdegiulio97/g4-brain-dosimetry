@@ -2,10 +2,20 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "g4-brain-dosimetry: Monte Carlo photon dosimetry on MRI-derived brain phantoms with Geant4"
 version: "1.1.0"
+doi: "10.5281/zenodo.25061024"
 date-released: "2026-12-10"
 license: MIT
 repository-code: "https://github.com/mdegiulio97/g4-brain-dosimetry"
 authors:
   - family-names: "De Giulio"
     given-names: "Michele Maria"
+    orcid: "https://orcid.org/0009-0004-7712-7576"
+    affiliation: "Università Cattolica del Sacro Cuore, Rome, Italy"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25061023"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25061024"
+    description: "Version 1.1.0"
 keywords: [Monte Carlo, Geant4, brain dosimetry, intraoperative radiotherapy, calcification]
